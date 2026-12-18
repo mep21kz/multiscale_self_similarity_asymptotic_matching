@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editor / OS
+.vscode/
+.DS_Store
+
+# Generated outputs (reproduced by running the scripts)
+results*/
+figures/
+outputs/
+*.pdf
+*.png
+
+# Scratch files
+test.py
+test.txt
